@@ -7,7 +7,7 @@
   "responseSizeInBytes": {
     "average": 206.05,
     "max": 3318.0,
-    "p95": 382.0
+    "p95": 490.0
   },
   "resources": [
     {
